@@ -14,7 +14,7 @@ This repo provides an interactive runner and focused Python scripts for running 
 
 ## Watch
 
-[![](https://img.youtube.com/vi/AjWfY7SnMBI/maxresdefault.jpg)](https://youtu.be/eazWZQKCC2Q)
+[![](https://img.youtube.com/vi/AjWfY7SnMBI/maxresdefault.jpg)](https://github.com/user-attachments/assets/294179f3-0316-4c18-a4f4-398d233da85e)
 <!-- For a thumbnail: 
 [![Watch the demo](assets/sstashy-poster.png)](assets/sstashy.mp4)
 -->

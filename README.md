@@ -10,10 +10,10 @@ End-to-end helper for creating, uploading, and putting Roblox clothing items on 
 
 This repo ships an interactive runner and small Python utilities so you can run the full pipeline or any step on its own.
 
-## Demo
+## Watch
 
-<video src="assets/demo.mp4" controls playsinline muted width="720">
-  <a href="assets/demo.mp4">Hello</a>
+<video src="assets/sstashy.mp4" controls playsinline muted width="720">
+  <a href="assets/sstashy.mp4">Hello</a>
 </video>
 
 ---
